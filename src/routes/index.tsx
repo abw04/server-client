@@ -29,10 +29,10 @@ function Home() {
 
   return (
     <div className="p-8">
-      <section>
+      <section className="flex flex-col gap-3 max-w-2xs pb-8">
         <input placeholder="Title" className="border" onChange={(event) => setTitle(event.target.value)} value={title} />
         <textarea placeholder="Content" className="border" onChange={(event) => setContent(event.target.value)} value ={content}></textarea>
-        <button className="border" onClick={createNoteHandler}>Create Note</button>
+        <button className="border-black p-2 bg-blue-600 rounded text-white" onClick={createNoteHandler}>Create Note</button>
       </section>
       {notes.map((note) => {
         return <div key={note.id}> {note.title} </div>;
